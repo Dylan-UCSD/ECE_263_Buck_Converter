@@ -4,7 +4,7 @@ clear
 Vin = 1.8;
 Vout = 0.8;
 Iout = 1;
-CurrentRipple = 1;
+CurrentRipple = 0.4;
 VoltageRipple = 0.03;
 
 
@@ -23,12 +23,12 @@ L_p = 60*10^-9;
 PtoN_Width_Ratio = 2; % 1 for equal widths
 
 % Set Oparational Params
-fsw = 80*10^6;
+fsw = 111*10^6;
 
 %% Select Parameters from Plots
 Select_LA_mm2 = 6; % Choose Inductor Area (mm^2)
 Select_SW_W_m = 0.050; % Choose switch Width (m);
-Cout = 80*10^-9;
+Cout = 20*10^-9;
 
 %%
 
@@ -51,7 +51,6 @@ L_area_mm2 = Select_LA_mm2;
 W_p = PtoN_Width_Ratio*W_n;
 
 Ron_n = UnitRon_n/(W_n/UnitW_n);
-
 Cgg_n = UnitCgg_n*(W_n/UnitW_n);
 Cgs_n = 0.5*Cgg_n;
 Cgd_n = 0.5*Cgg_n;
